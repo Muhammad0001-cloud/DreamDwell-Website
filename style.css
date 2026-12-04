@@ -1190,3 +1190,6 @@ footer {
     text-align: center;
     margin-bottom: 30px;
 }
+html {
+    scroll-behavior: smooth;
+}
