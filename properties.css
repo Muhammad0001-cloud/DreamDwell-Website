@@ -1,0 +1,321 @@
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #15171c;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+
+/* MAIN SECTION */
+
+.properties {
+    padding: 70px 5%;
+}
+
+
+/* HEADING */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.subtitle {
+    color: #d9ad62;
+    letter-spacing: 4px;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.section-heading h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.section-heading h1 span {
+    color: #d9ad62;
+}
+
+.description {
+    color: #b5b5b5;
+    font-size: 16px;
+}
+
+
+/* PROPERTY CONTAINER */
+
+.property-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+
+/* PROPERTY CARD */
+
+.property-card {
+    background-color: #202329;
+    border: 1px solid #383b42;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s ease;
+}
+
+.property-card:hover {
+    transform: translateY(-8px);
+    border-color: #d9ad62;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+
+/* PROPERTY IMAGE */
+
+.image-box {
+    height: 240px;
+    position: relative;
+    overflow: hidden;
+}
+
+.image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.property-card:hover .image-box img {
+    transform: scale(1.07);
+}
+
+
+/* BADGE */
+
+.badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background-color: #d9ad62;
+    color: #171717;
+    padding: 9px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+/* FAVORITE BUTTON */
+
+.favorite {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 38px;
+    height: 38px;
+    font-size: 23px;
+    cursor: pointer;
+}
+
+.favorite:hover {
+    color: #ff5555;
+}
+
+
+/* PROPERTY INFORMATION */
+
+.property-info {
+    padding: 22px;
+}
+
+.property-info h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.property-info h3 {
+    color: #d9ad62;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.location {
+    color: #b9b9b9;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+
+/* PROPERTY FEATURES */
+
+.features {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    border-top: 1px solid #393c43;
+    border-bottom: 1px solid #393c43;
+    padding: 15px 0;
+    font-size: 12px;
+    color: #dddddd;
+}
+
+.details {
+    color: #aaaaaa;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 18px 0;
+}
+
+
+/* VIEW DETAILS BUTTON */
+
+.view-btn {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #d9ad62;
+    color: #171717;
+    padding: 12px 20px;
+    border-radius: 7px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.view-btn:hover {
+    background-color: white;
+    transform: translateX(5px);
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+    .property-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    .property-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h1 {
+        font-size: 32px;
+    }
+
+    .properties {
+        padding: 45px 5%;
+    }
+}
+/* =========================
+   NAVIGATION BAR
+========================= */
+
+header {
+    width: 100%;
+    background-color: #202329;
+    border-bottom: 1px solid #383b42;
+    position: relative;
+    z-index: 10;
+}
+
+.navbar {
+    width: 90%;
+    max-width: 1250px;
+    margin: auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 25px 0;
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+}
+
+.logo span {
+    color: #d9ad62;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: white;
+    font-size: 14px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links .active {
+    color: #d9ad62;
+}
+
+.contact-btn {
+    background: #d9ad62;
+    color: #171717;
+
+    padding: 12px 23px;
+
+    border-radius: 3px;
+
+    font-size: 13px;
+    border: none;
+    cursor: pointer;
+}
+
+.contact-btn:hover {
+    background: white;
+}
+
+
+/* =========================
+   RESPONSIVE NAVIGATION
+========================= */
+
+@media (max-width: 900px) {
+
+    .nav-links {
+        gap: 15px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .navbar {
+        width: 94%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .contact-btn {
+        display: none;
+    }
+
+}
